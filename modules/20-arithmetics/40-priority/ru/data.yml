@@ -2,6 +2,9 @@
 name: Приоритет операций
 tips:
   - >
+    Деление выполняется раньше сложения. Без скобок на 5 разделится только
+    стоимость напитков.
+  - >
     [Приоритет
     операторов](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)
 definitions:
