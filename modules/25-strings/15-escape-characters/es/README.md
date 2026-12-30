@@ -77,7 +77,7 @@ También puedes insertar `\n` en cualquier parte de la cadena, antes, después, 
 
 ```javascript
 console.log("First line");
-console.log("\n"); // simplemente una línea vacía
+console.log("\n"); // dos saltos de línea: el propio \n y el que añade console.log
 console.log("Second line");
 ```
 
@@ -86,8 +86,11 @@ El resultado será el siguiente.
 ```text
 First line
 
+
 Second line
 ```
+
+Han quedado dos líneas vacías. `console.log()` ya termina la salida con un salto de línea, y el `\n` dentro de la cadena añade el segundo. Si necesitas exactamente una línea vacía, basta con llamar a `console.log()` sin argumentos.
 
 ## Cómo mostrar el propio carácter \n
 

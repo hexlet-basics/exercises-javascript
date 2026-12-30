@@ -77,7 +77,7 @@ You can also insert `\n` into any part of the string, before, after, or even use
 
 ```javascript
 console.log("First line");
-console.log("\n"); // just an empty line
+console.log("\n"); // two line breaks: \n itself and the one added by console.log
 console.log("Second line");
 ```
 
@@ -86,8 +86,11 @@ The result will be as follows.
 ```text
 First line
 
+
 Second line
 ```
+
+There are two empty lines. `console.log()` already ends its output with a line break, and the `\n` inside the string adds a second one. If you need exactly one empty line, just call `console.log()` without arguments.
 
 ## How to print the \n character itself
 
