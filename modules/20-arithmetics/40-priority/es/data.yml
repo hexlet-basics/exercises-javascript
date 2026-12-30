@@ -1,6 +1,9 @@
 ---
 name: Prioridad de las operaciones
 tips:
+  - >
+    La división se realiza antes que la suma. Sin paréntesis, solo se divide
+    entre 5 el costo de las bebidas.
   - |
     [Prioridad de los
     operadores](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)

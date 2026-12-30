@@ -1,6 +1,9 @@
 ---
 name: Operator precedence
 tips:
+  - >
+    Division is performed before addition. Without parentheses, only the cost of
+    the drinks is divided by 5.
   - |
     [Operator
     precedence](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)
